@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080808">
+  <title>A Birthday Tribute for Adit</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23080808'/%3E%3Ctext x='50' y='68' text-anchor='middle' font-size='62' fill='%23d71920' font-family='Arial'%3EA%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="opening" id="opening" aria-label="Opening surprise">
+    <canvas id="openingParticles" aria-hidden="true"></canvas>
+    <div class="opening-light" aria-hidden="true"></div>
+    <div class="opening-content">
+      <p class="eyebrow">A SPECIAL DAY FOR SOMEONE SPECIAL</p>
+      <h1>HEY, ADIT!</h1>
+      <p class="opening-subtitle">Today is all about you.</p>
+      <img class="opening-emblem" src="assets/images/psht-emblem.jpg" alt="Lambang PSHT - Persaudaraan Setia Hati Terate">
+      <div class="gift" id="gift" aria-hidden="true">
+        <div class="gift-lid"><span></span></div>
+        <div class="gift-ribbon"></div>
+        <div class="gift-box"></div>
+      </div>
+      <button class="primary-button" id="openSurprise" type="button">OPEN YOUR SURPRISE</button>
+    </div>
+  </div>
+
+  <div class="site-shell" id="siteShell">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Kembali ke Home">
+        <span>ADIT</span>
+        <small>BIRTHDAY TRIBUTE</small>
+      </a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="navLinks" aria-label="Navigasi utama">
+        <a href="#home" class="active">HOME</a>
+        <a href="#birthday">BIRTHDAY</a>
+        <a href="#brotherhood">BROTHERHOOD</a>
+        <a href="#letter">LETTER</a>
+        <a href="#final">FINAL MESSAGE</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <span id="birthday" class="section-anchor" aria-hidden="true"></span>
+        <canvas id="heroParticles" aria-hidden="true"></canvas>
+        <div class="hero-number" aria-hidden="true">26</div>
+        <div class="hero-content reveal">
+          <p class="eyebrow">THE NEXT CHAPTER STARTS NOW</p>
+          <h1>HAPPY BIRTHDAY,<br><span>ADIT!</span></h1>
+          <p class="hero-tagline">ANOTHER YEAR, ANOTHER CHAPTER, ANOTHER GREAT JOURNEY.</p>
+          <div class="birthday-stage">
+            <div class="cake" id="cake" aria-label="Kue ulang tahun">
+              <div class="cake-top"></div>
+              <div class="cake-frosting"></div>
+              <div class="cake-body">
+                <span class="candle"><i></i></span>
+                <span class="candle"><i></i></span>
+                <span class="candle"><i></i></span>
+              </div>
+              <div class="cake-base"></div>
+            </div>
+          </div>
+          <button class="primary-button" id="makeWish" type="button">MAKE A WISH</button>
+          <p class="wish-message" id="wishMessage" role="status">MAY ALL YOUR WISHES COME TRUE!</p>
+        </div>
+      </section>
+
+      <section class="brotherhood section" id="brotherhood">
+        <div class="section-grid">
+          <div class="brotherhood-copy reveal">
+            <p class="eyebrow">PSHT BROTHERHOOD</p>
+            <h2>BUKAN SEKADAR TEMAN,<br><span>TAPI SAUDARA.</span></h2>
+            <p class="brotherhood-name">PERSAUDARAAN SETIA HATI TERATE</p>
+            <p>Persaudaraan bukan hanya tentang kebersamaan hari ini, tetapi juga tentang saling menghargai, mendukung, menjaga silaturahmi, dan tumbuh bersama.</p>
+            <div class="red-rule"></div>
+            <blockquote>“Berbeda langkah, tetap satu tujuan. Saling menguatkan dalam perjalanan.”</blockquote>
+          </div>
+          <div class="brotherhood-art reveal">
+            <div class="art-glow"></div>
+            <img src="assets/images/persaudaraan.jpg" alt="Ilustrasi dua orang berseragam pencak silat hitam">
+          </div>
+        </div>
+      </section>
+
+      <section class="letter-section section" id="letter">
+        <div class="letter-heading reveal">
+          <p class="eyebrow">A PERSONAL MESSAGE</p>
+          <h2>A LETTER FOR YOU</h2>
+        </div>
+        <div class="letter-stage reveal">
+          <button class="envelope" id="envelope" type="button" aria-label="Buka surat untuk Adit">
+            <span class="envelope-top"></span>
+            <span class="envelope-side"></span>
+            <span class="seal">A</span>
+          </button>
+          <article class="letter-paper" id="letterPaper" aria-live="polite">
+            <div class="letter-content" id="letterContent"></div>
+          </article>
+          <button class="secondary-button" id="readLetter" type="button">READ YOUR LETTER</button>
+        </div>
+      </section>
+
+      <section class="final-section section" id="final">
+        <canvas id="finalParticles" aria-hidden="true"></canvas>
+        <div class="final-content reveal">
+          <p class="eyebrow">ONE MORE TIME</p>
+          <h2>ONCE AGAIN, HAPPY BIRTHDAY ADIT!</h2>
+          <p class="final-highlight">Stay strong, stay humble, keep growing.</p>
+          <p>May your journey be filled with success, happiness, and unforgettable memories.</p>
+          <p class="brotherhood-final">Persaudaraan, kebersamaan, dan kenangan akan selalu menjadi bagian dari perjalanan.</p>
+          <div class="sender">MADE BY ASSAQOF</div>
+          <button class="secondary-button" id="replaySurprise" type="button">REPLAY THE SURPRISE</button>
+        </div>
+      </section>
+    </main>
+
+    <div class="music-player" id="musicPlayer">
+      <button class="music-play" id="musicPlay" type="button" aria-label="Putar musik" title="Play">
+        <span class="play-icon"></span>
+      </button>
+      <div class="music-info">
+        <div class="equalizer" id="equalizer" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <span id="musicStatus">MUSIC READY</span>
+      </div>
+      <button class="music-mute" id="musicMute" type="button" aria-label="Mute musik" title="Mute">MUTE</button>
+    </div>
+
+    <audio id="birthdayMusic" src="assets/audio/birthday-adit.mp3" loop preload="metadata"></audio>
+  </div>
+
+  <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+  <noscript>Aktifkan JavaScript untuk menjalankan seluruh animasi website.</noscript>
+  <script src="script.js"></script>
+</body>
+</html>
